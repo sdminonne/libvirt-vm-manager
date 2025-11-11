@@ -1,0 +1,17 @@
+name: example-vm
+memory: 2048          # Memory in MB
+vcpus: 2              # Number of virtual CPUs
+disk_path: /var/lib/libvirt/images/example-vm.qcow2
+disk_size: 20         # Disk size in GB
+network_type: default # Options: default, bridge, nat
+# bridge: br0         # Uncomment and set if using bridge network type
+os_variant: ubuntu22.04
+
+# Optional: Uncomment to install from ISO
+# iso_path: /path/to/installation.iso
+
+# Optional: Cloud-init configuration (not fully implemented yet)
+# cloud_init:
+#   user_data: /path/to/user-data
+#   meta_data: /path/to/meta-data
+#   network_config: /path/to/network-config
